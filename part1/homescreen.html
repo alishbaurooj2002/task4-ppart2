@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #000;
+    }
+
+    /* Container to center content and limit width */
+    .container {
+      max-width: 600px; /* Slightly larger for desktop */
+      width: 100%;
+      margin: auto;
+      padding: 0 10px;
+    }
+
+    /* Top Navbar */
+    .top-navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 100;
+    }
+
+    .top-navbar h1 {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 28px;
+    }
+
+    .top-icons i {
+      font-size: 22px;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    /* Stories Section */
+    .stories {
+      display: flex;
+      overflow-x: auto;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+      background: #fff;
+    }
+
+    .story {
+      flex: 0 0 auto;
+      width: 18%; /* Responsive width for multiple screens */
+      min-width: 60px;
+      margin-right: 10px;
+      text-align: center;
+    }
+
+    .story img {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;;
+        border: 2px solid #ff0040; /* Story ring */
+        padding: 2px;
+        object-fit: cover;
+    }
+
+    .story p {
+      font-size: 12px;
+      margin-top: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .stories::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Posts */
+    .posts {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .post {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 20px;
+    }
+
+    .post-header {
+      display: flex;
+      align-items: center;
+      padding: 10px 0;
+    }
+
+    .post-header img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .post-header p {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .post img.post-image {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+
+    .post-icons {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+    }
+
+    .post-icons .left-icons i {
+      margin-right: 15px;
+      cursor: pointer;
+    }
+
+    .post-icons i {
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .likes {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    .post-date {
+      font-size: 10px;
+      color: gray;
+      margin-top: 3px;
+    }
+
+    /* Responsive adjustments */
+    @media screen and (max-width: 480px) {
+      .top-navbar h1 {
+        font-size: 24px;
+      }
+
+      .story p {
+        font-size: 11px;
+      }
+
+      .post-header p {
+        font-size: 13px;
+      }
+
+      .post-icons i {
+        font-size: 20px;
+      }
+    }
+    @media screen and (min-width: 200px) and (max-width: 500px) {
+
+        .story img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;;
+        border: 2px solid #ff0040; /* Story ring */
+        padding: 2px;
+        object-fit: cover;
+    }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Top Navbar -->
+    <div class="top-navbar">
+      <h1>Instagram</h1>
+      <div class="top-icons">
+        <i class="fa-solid fa-plus"></i>
+        <i class="fa-regular fa-heart"></i>
+        <i class="fa-regular fa-paper-plane"></i>
+      </div>
+    </div>
+
+    <!-- Stories -->
+    <div class="stories">
+      <div class="story">
+        <img src="images/image2.png" alt="story">
+        <p>Your Story</p>
+      </div>
+      <div class="story">
+        <img src="images/image3.png" alt="story">
+        <p>lil_lapisla</p>
+      </div>
+      <div class="story">
+        <img src="images/image4.png" alt="story">
+        <p>lofty323</p>
+      </div>
+      <div class="story">
+        <img src="images/image5.png" alt="story">
+        <p>kenzoere</p>
+      </div>
+      <div class="story">
+        <img src="images/profile.png" alt="story">
+        <p>photo123</p>
+      </div>
+    </div>
+
+    <!-- Posts -->
+    <div class="posts">
+      <div class="post">
+        <div class="post-header">
+          <img src="https://randomuser.me/api/portraits/men/6.jpg" alt="profile">
+          <p>photosbyen</p>
+        </div>
+        <img class="post-image" src="images/image10.png" alt="post">
+        <div class="post-icons">
+          <div class="left-icons">
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-regular fa-comment"></i>
+            <i class="fa-regular fa-paper-plane"></i>
+          </div>
+          <i class="fa-regular fa-bookmark"></i>
+        </div>
+        <div class="likes">Liked by kenzoere and others</div>
+        <div class="post-date">November 12</div>
+      </div>
+      <!-- Add more posts if needed -->
+    </div>
+
+  </div>
+
+</body>
+</html>

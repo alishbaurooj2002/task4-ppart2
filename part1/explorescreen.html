@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Explore Masonry</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #000;
+    }
+
+    .container {
+      max-width: 600px; /* same as home screen */
+      width: 100%;
+      margin: auto;
+      padding: 10px;
+      min-height: 100vh;
+    }
+
+    /* Top Search Bar */
+    .top-search {
+      display: flex;
+      align-items: center;
+      margin: 10px 0;
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #fafafa;
+    }
+
+    .top-search i {
+      font-size: 18px;
+      color: gray;
+      margin-right: 8px;
+    }
+
+    .top-search input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+      background: transparent;
+    }
+
+    /* Masonry Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 150px;
+      gap: 2px;
+      margin-top: 10px;
+    }
+
+    .grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      border-radius: 4px;
+    }
+
+    .grid img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Larger images spanning 2 columns or 2 rows */
+    .span-2-col {
+      grid-column: span 2;
+    }
+
+    .span-2-row {
+      grid-row: span 2;
+    }
+
+    /* Responsive adjustments */
+    @media screen and (max-width: 480px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 120px;
+      }
+
+      .span-2-col {
+        grid-column: span 2;
+      }
+
+      .span-2-row {
+        grid-row: span 2;
+      }
+    }
+
+    @media screen and (min-width: 481px) and (max-width: 768px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 140px;
+      }
+      .span-2-col {
+        grid-column: span 2;
+      }
+      .span-2-row {
+        grid-row: span 2;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Top Search Bar -->
+    <div class="top-search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Search">
+    </div>
+
+    <!-- Masonry Grid -->
+    <div class="grid">
+      <img src="images/image2.png" alt="explore1">
+      <img src="images/image3.png" alt="explore2" class="span-2-row">
+      <img src="images/image4.png" alt="explore3">
+      <img src="images/image5.png" alt="explore4">
+      <img src="images/image6.png" alt="explore10">
+      <img src="images/image7.png" alt="explore5" class="span-2-col">
+      <img src="images/image8.png" alt="explore6">
+      <img src="images/image9.png" alt="explore7">
+      <img src="images/image11.png" alt="explore8" class="span-2-row">
+      <img src="images/image10.png" alt="explore9">
+    </div>
+
+  </div>
+
+</body>
+</html>
